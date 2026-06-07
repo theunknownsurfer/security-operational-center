@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+psutil
+scikit-learn
+pandas
+jinja2
+python-multipart
